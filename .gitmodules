@@ -1,3 +1,6 @@
 [submodule "Week03/Source/ThirdParty/DirectXTK"]
 	path = Week03/Source/ThirdParty/DirectXTK
 	url = https://github.com/microsoft/DirectXTK.git
+[submodule "Week04/Source/ThirdParty/DirectXTK"]
+	path = Week04/Source/ThirdParty/DirectXTK
+	url = https://github.com/microsoft/DirectXTK.git
