@@ -4,3 +4,9 @@
 [submodule "Week04/Source/ThirdParty/DirectXTK"]
 	path = Week04/Source/ThirdParty/DirectXTK
 	url = https://github.com/microsoft/DirectXTK.git
+[submodule "Week05/Source/ThirdParty/DirectXTK"]
+	path = Week05/Source/ThirdParty/DirectXTK
+	url = https://github.com/microsoft/DirectXTK.git
+[submodule "Week05/Source/ThirdParty/meshoptimizer"]
+	path = Week05/Source/ThirdParty/meshoptimizer
+	url = https://github.com/zeux/meshoptimizer.git
