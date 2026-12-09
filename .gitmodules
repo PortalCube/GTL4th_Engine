@@ -16,3 +16,8 @@
 [submodule "Week06/Source/ThirdParty/meshoptimizer"]
 	path = Week06/Source/ThirdParty/meshoptimizer
 	url = https://github.com/zeux/meshoptimizer.git
+[submodule "Week09/Source/ThirdParty/ImGui"]
+	path = Week09/Source/ThirdParty/ImGui
+	url = https://github.com/ocornut/imgui
+	branch = docking
+	ignore = untracked
