@@ -1,0 +1,19 @@
+{
+	"C_Cpp.intelliSenseEngine": "disabled",
+	"C_Cpp.autocomplete": "disabled",
+	"C_Cpp.errorSquiggles": "disabled",
+
+	"clangd.arguments": [
+		"--compile-commands-dir=${workspaceFolder}",
+		"--background-index",
+		"--header-insertion=never",
+		"--completion-style=detailed",
+		"--function-arg-placeholders=false",
+		"-j=8"
+	],
+
+	"files.associations": {
+		"*.hlsl": "hlsl",
+		"*.hlsli": "hlsl"
+	}
+}
